@@ -8,7 +8,7 @@ A group project for ENGR 1330 at Texas Tech University. We analyzed hourly vehic
 - Exploratory data analysis: summary statistics, outlier flags, correlations and plots
 - Polynomial regression (degree 3) for Junctions 1 and 2
 - Trend and daily-cycle (harmonic) regression for Junction 3
-- A Tkinter desktop app that predicts traffic with an uncertainty range, and can add new observations and retrain
+- A Tkinter desktop window that predicts traffic with an uncertainty range, and can add new observations and retrain
 
 ## Results (random 70/30 split)
 
